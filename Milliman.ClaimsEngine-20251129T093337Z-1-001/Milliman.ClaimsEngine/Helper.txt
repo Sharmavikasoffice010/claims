@@ -1,0 +1,36 @@
+Add-Migration AddClient
+update-database
+
+----------
+
+select  * from Claims
+select  * from AccidentDetails
+select  *  from Claims
+select  *  from AccidentDetails
+select  *  from Addresses
+select  *  from  ClaimDiagnosisCodes
+select  *  from  ClaimProcedureCodes
+select  *  from  Claims
+select  *  from  Clients
+select  *  from Patients
+select  *  from  Payers
+select  *  from  Providers
+select  *  from  ServiceLineDiagnosisPointers
+select  *  from ServiceLines 
+
+--------------
+select  * from Claims
+select  * from AccidentDetails
+delete from Claims
+delete from AccidentDetails
+delete from Addresses
+delete from  ClaimDiagnosisCodes
+delete from  ClaimProcedureCodes
+delete from  Claims
+delete from  Clients
+delete from Patients
+delete from  Payers
+delete from  Providers
+delete from  ServiceLineDiagnosisPointers
+delete from ServiceLines 
+

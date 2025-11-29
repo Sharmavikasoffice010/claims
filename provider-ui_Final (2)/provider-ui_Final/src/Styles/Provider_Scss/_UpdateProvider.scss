@@ -1,0 +1,145 @@
+.form-popup.update-form {
+  width: 100%;
+  max-width: 100%;
+  max-height: 70vh;
+  padding: 25px 30px;
+  overflow-y: auto;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  color: #2c3e50;
+
+  /* title */
+  h3 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 25px;
+  }
+
+  /* form layout */
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+
+      label {
+        font-weight: 600;
+        margin-bottom: 6px;
+        color: #34495e;
+      }
+
+      input,
+      select {
+        padding: 11px 14px;
+        border: 1px solid #d0d7de;
+        border-radius: 8px;
+        font-size: 15px;
+        background-color: #fafafa;
+        transition: all 0.3s ease;
+
+        &:focus {
+          border-color: #3498db;
+          background-color: #fff;
+          outline: none;
+          box-shadow: 0 0 6px rgba(52, 152, 219, 0.25);
+        }
+
+        &[readonly] {
+          background-color: #ececec;
+          color: #7f8c8d;
+        }
+      }
+    }
+
+    /* checkbox */
+    .checkbox-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 500;
+      margin-top: 10px;
+
+      input[type="checkbox"] {
+        width: 18px;
+        height: 18px;
+        accent-color: #3498db;
+      }
+    }
+
+    /* address section title */
+    .form-section-title {
+      margin-top: 20px;
+      font-size: 16px;
+      font-weight: 600;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 5px;
+      color: #2c3e50;
+    }
+
+    /* actions */
+    .form-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 15px;
+      margin-top: 25px;
+      border-top: 1px solid #eaeaea;
+      padding-top: 15px;
+
+      button {
+        padding: 10px 20px;
+        font-size: 15px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: all 0.3s ease;
+
+        &.btn-save {
+          background-color: #3498db;
+          color: white;
+
+          &:hover {
+            background-color: #2980b9;
+          }
+        }
+
+        &.btn-cancel {
+          background-color: #bdc3c7;
+          color: white;
+
+          &:hover {
+            background-color: #95a5a6;
+          }
+        }
+      }
+    }
+  }
+
+  /* responsive */
+  @media (max-width: 768px) {
+    padding: 20px;
+
+    form {
+      gap: 14px;
+
+      input,
+      select {
+        font-size: 14px;
+        padding: 9px 11px;
+      }
+
+      .form-actions {
+        flex-direction: column;
+        gap: 10px;
+
+        button {
+          width: 100%;
+        }
+      }
+    }
+  }
+}

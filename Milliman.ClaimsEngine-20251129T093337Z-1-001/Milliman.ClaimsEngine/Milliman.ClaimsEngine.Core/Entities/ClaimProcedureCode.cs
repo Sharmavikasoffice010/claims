@@ -1,0 +1,24 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations.Schema;
+using System.ComponentModel.DataAnnotations;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Milliman.ClaimsEngine.Core.Entities
+{
+    public class ClaimProcedureCode
+    {
+        [Key]
+        public Guid Id { get; set; } // Primary key (new Guid)
+
+        public Guid ClaimId { get; set; } // Foreign key
+        [ForeignKey("ClaimId")]
+        public Claim Claim { get; set; }
+
+        [Required, MaxLength(20)]
+        public string ProcedureCode { get; set; } // e.g., "0DJ08ZZ"
+    }
+
+}

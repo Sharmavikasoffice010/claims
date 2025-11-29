@@ -1,0 +1,90 @@
+{
+  "ClaimId": "CLM123456",
+  "ClaimType": "Inpatient",
+  "Patient": {
+    "FirstName": "John",
+    "LastName": "Doe",
+    "DateOfBirth": "1980-01-01",
+    "MemberId": "MEM98765",
+    "Gender": "M",
+    "Address": {
+      "Street": "123 Main St",
+      "City": "Anytown",
+      "State": "CA",
+      "ZipCode": "90210"
+    },
+    "ComorbidityStatus": "CC"
+  },
+  "Provider": {
+    "ProviderId": "NPI12345",
+    "Name": "Dr. Smith Clinic",
+    "Address": {
+      "Street": "456 Health Ave",
+      "City": "Anytown",
+      "State": "CA",
+      "ZipCode": "90210"
+    }
+  },
+  "BillingProvider": {
+    "ProviderId": "NPI67890",
+    "Name": "Billing Services Inc.",
+    "Address": {
+      "Street": "789 Finance Blvd",
+      "City": "Anytown",
+      "State": "CA",
+      "ZipCode": "90210"
+    }
+  },
+  "ReferringProvider": {
+    "ProviderId": "NPI11223",
+    "Name": "Dr. Referral",
+    "Address": {
+      "Street": "101 Refer St",
+      "City": "Anytown",
+      "State": "CA",
+      "ZipCode": "90210"
+    }
+  },
+  "Payer": {
+    "PayerId": "PAY001",
+    "Name": "HealthInsure Co."
+  },
+  "ServiceLines": [
+    {
+      "ServiceCode": "99223",
+      "ProcedureCode": "0DJ08ZZ",
+      "DiagnosisPointers": [ 1, 2 ],
+      "ServiceDate": "2025-09-01",
+      "ChargeAmount": 500.00,
+      "Quantity": 1,
+      "Modifiers": "25"
+    },
+    {
+      "ServiceCode": "93000",
+      "ProcedureCode": "",
+      "DiagnosisPointers": [ 1 ],
+      "ServiceDate": "2025-09-01",
+      "ChargeAmount": 200.00,
+      "Quantity": 1,
+      "Modifiers": ""
+    }
+  ],
+  "DiagnosisCodes": [ "I10", "E11.9" ], // Primary: Hypertension, Secondary: Type 2 Diabetes
+  "ProcedureCodes": [ "0DJ08ZZ" ], // e.g., Endoscopic procedure
+  "DRGCode": "470", // Major Joint Replacement
+  "PriorAuthNumber": "AUTH45678",
+  "DateOfAdmission": "2025-08-30",
+  "DateOfDischarge": "2025-09-05",
+  "Accident": {
+    "AccidentDate": null,
+    "AccidentType": "",
+    "Description": ""
+  },
+  "TotalCharge": 700.00,
+  "SubmissionDate": "2025-09-06",
+  "CustomAttributes": {
+    "PolicyType": "Standard",
+    "PriorAuthRequired": true,
+    "ClinicalNotes": "Patient underwent surgery with complications"
+  }
+}

@@ -1,0 +1,6 @@
+@Milliman.ClaimsEngine.Apps.MainApi_HostAddress = http://localhost:5206
+
+GET {{Milliman.ClaimsEngine.Apps.MainApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

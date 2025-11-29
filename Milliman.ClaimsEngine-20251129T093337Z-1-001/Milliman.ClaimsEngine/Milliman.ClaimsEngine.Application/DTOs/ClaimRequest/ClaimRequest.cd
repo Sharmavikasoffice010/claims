@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Milliman.ClaimsEngine.Application.DTOs.ClaimRequest.ClaimRequest">
+    <Position X="3" Y="0.5" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>ACAAQAIAAAAAEAAIQACAFBNAKgVAACACAAAAMAAICAg=</HashCode>
+      <FileName>DTOs\ClaimRequest\ClaimRequest.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="PolicyInfo" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Milliman.ClaimsEngine.Application.DTOs.ClaimRequest.PatientInfo">
+    <Position X="6.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAFAEQCAAAACAEAAAAQABIAAQAAACAAAAQAAAAAg=</HashCode>
+      <FileName>DTOs\ClaimRequest\PatientInfo.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Address" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Milliman.ClaimsEngine.Application.DTOs.ClaimRequest.Address">
+    <Position X="10" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAIAAAAAAAAAAAAAAABAAIABAAAAAA=</HashCode>
+      <FileName>DTOs\ClaimRequest\Address.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Milliman.ClaimsEngine.Application.DTOs.ClaimRequest.ServiceLine">
+    <Position X="7.25" Y="5.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAABAAQAAAAAQIFEAABCIAAAA6ACwIAGAAIgAAAAQA=</HashCode>
+      <FileName>DTOs\ClaimRequest\ServiceLine.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Milliman.ClaimsEngine.Application.DTOs.ClaimRequest.PaymentInfo">
+    <Position X="0.5" Y="0.5" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAABAAAAEAEAAAAEAADAAAAAAMAAAAAAAAAAAAAAAAE=</HashCode>
+      <FileName>DTOs\ClaimRequest\PaymentInfo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Milliman.ClaimsEngine.Application.DTOs.ClaimRequest.ProviderInfo">
+    <Position X="10" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAABAAACAAAAAJJAAAAQABEAACAAACAAAABAAQAAA=</HashCode>
+      <FileName>DTOs\ClaimRequest\ProviderInfo.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Address" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Milliman.ClaimsEngine.Application.DTOs.ClaimRequest.AuthorizationInfo">
+    <Position X="4.5" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgAEAAAACAAAAAAAAAAAEAhAAAAAAAAAAAAAAAIA=</HashCode>
+      <FileName>DTOs\ClaimRequest\AuthorizationInfo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Milliman.ClaimsEngine.Application.DTOs.ClaimRequest.PolicyInfo">
+    <Position X="0.5" Y="3.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAgAAAAAAIgAAAACAAAAAAAAAAAAAEAgAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\ClaimRequest\PolicyInfo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

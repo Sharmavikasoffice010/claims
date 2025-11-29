@@ -1,0 +1,95 @@
+{
+  "claimId": "CLM123456",
+  "status": "Partial",
+  "approvedAmount": 700.00,
+  "paidAmount": 630.000,
+  "calculatedDRGCode": "470",
+  "details": [
+    {
+      "serviceCode": "99223",
+      "ruleType": "Business",
+      "ruleApplied": "EligibilityRule",
+      "outcome": "Approved",
+      "reason": "Covered under policy",
+      "adjustedAmount": 500.00,
+      "drgValidation": null,
+      "ruleId": "BIZ-001",
+      "notes": "Member active on date of service"
+    },
+    {
+      "serviceCode": "93000",
+      "ruleType": "Business",
+      "ruleApplied": "EligibilityRule",
+      "outcome": "Approved",
+      "reason": "Covered under policy",
+      "adjustedAmount": 200.00,
+      "drgValidation": null,
+      "ruleId": "BIZ-001",
+      "notes": "Member active on date of service"
+    },
+    {
+      "serviceCode": null,
+      "ruleType": "DRG",
+      "ruleApplied": "DRGValidationRule",
+      "outcome": "Approved",
+      "reason": "DRG code 470 matches diagnoses",
+      "adjustedAmount": 0,
+      "drgValidation": true,
+      "ruleId": "DRG-900",
+      "notes": "Validated against diagnoses and procedures"
+    },
+    {
+      "serviceCode": "93000",
+      "ruleType": "Business",
+      "ruleApplied": "PriorAuthorizationRule",
+      "outcome": "Denied",
+      "reason": "Prior authorization missing",
+      "adjustedAmount": -50,
+      "drgValidation": null,
+      "ruleId": "AUTH-301",
+      "notes": "Would be approved if prior auth provided"
+    },
+    {
+      "serviceCode": null,
+      "ruleType": "Business",
+      "ruleApplied": "ProviderCredentialingRule",
+      "outcome": "Denied",
+      "reason": "Rendering provider not credentialed",
+      "adjustedAmount": -100,
+      "drgValidation": null,
+      "ruleId": "PROV-1101",
+      "notes": "Provider suspended"
+    },
+    {
+      "serviceCode": "99223",
+      "ruleType": "Business",
+      "ruleApplied": "MaxChargeRule",
+      "outcome": "Partial",
+      "reason": "Charge capped to fee schedule",
+      "adjustedAmount": -25,
+      "drgValidation": null,
+      "ruleId": "PRICE-501",
+      "notes": "Capped per contract"
+    }
+  ],
+  "fraudInfo": {
+    "fraudScore": 0.2,
+    "isFlagged": false,
+    "fraudReasons": [
+      "High charge for DRG 470"
+    ]
+  },
+  "validationErrors": [],
+  "errors": [],
+  "processingDate": "2025-09-09T03:58:48.6096579Z",
+  "totalAdjustedAmount": 1225.00,
+  "ruleSetVersion": "rules-v3.2.1",
+  "auditId": "AUD-20250909-035848",
+  "correlationId": "08ae0a25-33ac-4706-8c91-16d5e4247303",
+  "denialReasons": [
+    "PRIORAUTHORIZATIONRULE",
+    "PROVIDERCREDENTIALINGRULE"
+  ],
+  "processedBy": "AdjudicationEngine-v3.2.1",
+  "notes": "Mock adjudication with eligibility, DRG validation, prior auth, provider credentialing, pricing, fraud checks"
+}
