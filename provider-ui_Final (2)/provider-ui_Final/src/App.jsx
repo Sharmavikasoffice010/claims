@@ -71,6 +71,7 @@ import ProviderList from "./components/ProviderInfo/ProviderList";
 import TariffMasterPage from "./pages/TariffMasterPage";
 import Modal from "react-modal";
 import "./styles/Provider_SCSS/main.scss";
+import ClaimsRefPage from "./pages/ClaimsRefPage";
 import DashboardPage from "./pages/DashboardPage"; // ← SAME
 
 Modal.setAppElement("#root");
@@ -133,6 +134,7 @@ function App() {
                 <Routes>
                   <Route path="/providers" element={<ProviderList />} />
                   <Route path="/tariffs" element={<TariffMasterPage />} />
+                      <Route path="/Category" element={<ClaimsRefPage />} />
                   <Route path="/dash" element={<DashboardPage />} />{" "}
                   {/* Optional */}
                   <Route

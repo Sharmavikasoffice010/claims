@@ -96,6 +96,17 @@ const Layout = ({ children }) => {
               <span style={{ fontSize: "18px" }}>Tariff Master</span>
             </Link>
           </li>
+
+           <li>
+              <Link
+                to="/Category"
+                 style={linkStyle("/Category")}
+              onMouseEnter={handleMouseEnter}
+              onMouseLeave={handleMouseLeave}
+              >
+                 <span style={{ fontSize: "18px" }}>Category</span>
+              </Link>
+            </li>
         </ul>
       </nav>
 
